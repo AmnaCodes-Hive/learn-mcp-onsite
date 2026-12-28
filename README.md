@@ -1,1 +1,1 @@
-# learn-mcp-onsite
+# learn-mcp-onsite-by-amna
